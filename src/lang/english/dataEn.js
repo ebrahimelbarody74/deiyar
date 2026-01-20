@@ -1,0 +1,109 @@
+export const storesEn = "Stores";
+export const packagesEn = "packages";
+export const privacyEn = "Privacy";
+export const aboutEn = "About";
+export const contactEn = "Contact";
+export const addyourstoreEn = "Add Your Store";
+export const registerasEn = "Register As";
+export const loginasClientEn = "Login Client Form";
+export const loginasOwnerEn = "Store Owner Login Form";
+export const clientEn = "Client";
+export const ownerEn = "Owner";
+export const getyourcardnowEn = "Get your card now!";
+export const recommendstoresEn = "Recommend Stores";
+export const virtualdiscountcardtoenjoydiscountandsaveyourmoneynowEn =
+  "VIRTUAL DISCOUNT CARD to enjoy discount and save your money now!";
+export const shopsmarterandsavemorewithourvirtualdiscountcardgetaccesstoexclusivedealsanddiscountsonawiderangeofproductsandserviceswithyourqrcode =
+  "Shop smarter and save more with our virtual discount card Get access to exclusive deals and discounts on a wide range of products and services With your QR Code, you can save money on everything Sign up now and start enjoying the benefits of our Hayat discount card!";
+export const followusonsocialmediaEn = "Follow Us On Social Media";
+export const searchstoresEn = "Search Stores";
+export const searchEn = "Search";
+export const filterssearchEn = "Filters Search";
+export const storenameEn = "Store Name";
+export const countryEn = "Country";
+export const selectcityEn = "Select City";
+export const selectdistrictEn = "Select District";
+export const categoriesEn = "Categories";
+export const filterEn = "Filter";
+export const loginEn = "Login";
+export const whataboutcategoriesEn = "What about categories?";
+export const discoverexclusivediscountbenefitstodaywithhayatdiscountEn =
+  "Discover exclusive discount benefits today with Hayat Discount!";
+export const usefullinksEn = "Useful Links";
+export const aboutusEn = "About Us";
+export const contactusEn = "Contact Us";
+export const chooseyourpackagenowEn = "Choose your Package now!";
+export const ourdiscountcardpackageoffersexclusivedealsanddiscountsfromourpartnersacrossarangeofservicesEn =
+  "Our discount card package offers exclusive deals and discounts from our partners across a range of services";
+export const signupwithustoenjoythediscountcardbenefitsdontmissoutontheseamazingoffersandbookyourpackagewithusnowEn =
+  "Sign up with us to enjoy the Discount Card benefits Don't miss out on these amazing offers and book your package with us NOW!";
+export const getitnowEn = "Get it now";
+export const nothanksEn = "No, thanks";
+export const recommendusastoreEn =
+  "Recommend us a store (If you want a specific store to be added to our discount stores list, you can fill in the below fields and we will do the rest for you!)";
+export const cityEn = "City";
+export const districtEn = "District";
+export const googlemaplinkEn = "Google Map Link";
+export const sitelinkorsociallinkEn = "Site Link or Social Link";
+export const submitEn = "Submit";
+export const selectcountryEn = "Select country";
+export const enterstorenameEn = "Enter Store Name";
+export const entergooglemaplinkEn = "Enter Google Map Link";
+export const entersitelinkorsociallinkEn = "Enter Site Link or Social Link";
+export const homeEn = "Home";
+export const notverifiedEn = "Not Verified";
+export const verifiedEn = "Verified";
+export const nameEn = "Name";
+export const categoryEn = "Category";
+export const moredetailsEn = "More details";
+export const storeonsocialmediaEn = "Store on Social Media";
+export const phoneEn = "Phone";
+export const storedescriptionEn = "Store Description";
+export const viewonmapEn = "View on Map";
+export const storereviewEn = "Store Review";
+export const torateeachstoreyouhavetologinorregisterEn =
+  "To rate each store you have to login or register";
+export const shareonsocialmediaEn = "Share on social media";
+export const urlcopiedtoclipboardEn =
+  "URL copied to clipboard. You can now paste it anywhere using Ctrl+V (Cmd+V on Mac)";
+export const starsEn = "Stars:";
+export const haveyougotdiscountEn = "Have you got discount?";
+export const yournotesEn = "Your notes";
+export const sayyesornoEn = "Say Yes or No";
+export const discountgotEn = "Discount Got?";
+export const yesEn = "Yes";
+export const noEn = "No";
+export const kindlyaddstarsEn = "Kindly add stars";
+export const availalepackagesEn = "Available Packages";
+export const oneMonthEn = "1 Month";
+export const threeMonthsEn = "3 Months";
+export const sixMonthsEn = "6 Months";
+export const twelveMonthsEn = "12 Months";
+export const packagecostEn = "Package Cost";
+export const privacytitleEn = "Privacy Title";
+export const termsofuseEn = "Terms Of Use";
+export const companyinformationEn = "Company Information";
+export const locationdetailsEn = "Location Details:";
+export const addressEn = "Address:";
+export const streetEn = "Street:";
+export const officeEn = "Office #:";
+export const formalemailsEn = "Emails";
+export const formalcallcentercontactEn = "Formal Call Center Contact";
+export const socialcontactEn = "Social Contact";
+export const phonenumbersEn = "Phone Numbers";
+export const phonenumberEn = "Phone Number:";
+export const contactformEn = "Contact Form";
+export const enteryourusernameEn = "Enter your username";
+export const enteryourphonenumberEn = "Enter your phone number";
+export const enteryouremailEn = "Enter your email";
+export const enteryourmessageEn = "Enter your message";
+export const clientregistrationformEn = "Client registration form";
+export const fullnameEn = "Full Name";
+export const passwordEn = "Password";
+export const confirmpasswordEn = "Confirm password";
+export const imnotarobotEn = "I'm not a robot";
+export const registerEn = "Register";
+export const alreadyhaveaccountEn = "Already have account? Login";
+export const registrationsuccessfulEn =
+  "Registration successful. You need to verify your account. We sent an activation link, please check your email.";
+// Continue adding more as needed...

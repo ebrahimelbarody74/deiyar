@@ -1,0 +1,109 @@
+export const storesTr = "Mağazalar";
+export const packagesTr = "paketler";
+export const privacyTr = "Gizlilik";
+export const aboutTr = "Hakkında";
+export const contactTr = "İletişim ";
+export const addyourstoreTr = "Mağaza ekle";
+export const registerasTr = "Üye ol ";
+export const loginasClientTr = "Müşteri giriş formu ";
+export const loginasOwnerTr = "Satıcı giriş Formu";
+export const clientTr = "Müşteri";
+export const ownerTr = "Satıcı";
+export const getyourcardnowTr = "Şimdi Al ";
+export const recommendstoresTr = "Mağaza Öner ";
+export const virtualdiscountcardtoenjoydiscountandsaveyourmoneynowTr =
+  "Paranızdan tasarruf etmek ve indirim kazanmak için sanal indirim kartı !";
+export const shopsmarterandsavemorewithourvirtualdiscountcardgetaccesstoexclusivedealsanddiscountsonawiderangeofproductsandserviceswithyourqrcode =
+  "Daha mantıklı alışveriş yapın ve sanal indirim kartımızla daha fazla tasarruf edin. Çok çeşitli ürün ve hizmetlerde özel fırsatlara ve indirimlere erişin. QR kodunuzla her şeyden tasarruf edebilirsiniz. Şimdi üye ol ve Hayat indirim kartımızın avantajlarından yararlanmaya başlayın!";
+export const followusonsocialmediaTr = "Bizi sosyal medyada takip edin";
+export const searchstoresTr = "Mağaza ara ";
+export const searchTr = "Ara";
+export const filterssearchTr = "Filtrele ";
+export const storenameTr = "Mağaza ismi";
+export const countryTr = "Ülke";
+export const selectcityTr = "İl seç";
+export const selectdistrictTr = "İlçe seç";
+export const categoriesTr = "Kategoriler";
+export const filterTr = "Ara";
+export const loginTr = "Giriş yap";
+export const whataboutcategoriesTr = "What about categories?";
+export const discoverexclusivediscountbenefitstodaywithhayatdiscountTr =
+  "Hayat indirimi ile bugün özel indirim avantajlarını keşfedin!";
+export const usefullinksTr = "kullanışlı bağlantılar";
+export const aboutusTr = "Hakkımızda";
+export const contactusTr = "Bize ulaşın ";
+export const chooseyourpackagenowTr = "Paketini şimdi seç !";
+export const ourdiscountcardpackageoffersexclusivedealsanddiscountsfromourpartnersacrossarangeofservicesTr =
+  "İndirim kartı paketimiz, çeşitli hizmetlerde iş birliğimiz olan mağazalardan özel fırsatlar ve indirimler sunar.";
+export const signupwithustoenjoythediscountcardbenefitsdontmissoutontheseamazingoffersandbookyourpackagewithusnowTr =
+  "İndirim kartı avantajlarının tadını çıkarmak için kaydolun Bu muhteşem teklifleri kaçırmayın ve paketinizi erkenden rezerve edin!.";
+export const getitnowTr = "Şimdi al ";
+export const nothanksTr = "Hayır, teşekkürler";
+export const recommendusastoreTr =
+  "Bize bir mağaza tavsiye edin (indirim mağazaları listemize belirli bir mağazanın eklenmesini istiyorsanız, aşağıdaki alanları doldurabilirsiniz ve gerisini sizin için biz yaparız!)";
+export const cityTr = "İl";
+export const districtTr = "İlçe ";
+export const googlemaplinkTr = "Konum linki ";
+export const sitelinkorsociallinkTr = "Site veya sosyal medya linki";
+export const submitTr = "Tamamla";
+export const selectcountryTr = "Ülke Seç";
+export const enterstorenameTr = "Mağaza ismi ekle";
+export const entergooglemaplinkTr = "Konum linki ekle";
+export const entersitelinkorsociallinkTr = "Site veya sosyal medya linki ekle";
+export const homeTr = "Ana sayfa ";
+export const notverifiedTr = "Doğrulanmadı";
+export const verifiedTr = "Doğrulandı";
+export const nameTr = "İsim";
+export const categoryTr = "Kategori";
+export const moredetailsTr = "Daha fazla ";
+export const storeonsocialmediaTr = "Sosyal Medyada Mağaza";
+export const phoneTr = "Telefon";
+export const storedescriptionTr = "Mağaza";
+export const viewonmapTr = "Haritada göster ";
+export const storereviewTr = "Değerlendirmeler";
+export const torateeachstoreyouhavetologinorregisterTr =
+  "Bir mağazayı değerlendirmek için giriş yap veya üye ol.";
+export const shareonsocialmediaTr = "Sosyal Medyada Paylaş";
+export const urlcopiedtoclipboardTr =
+  "URL Panoya kopyalandı. Artık CTRL+V (Mac'te CMD+V) kullanarak herhangi bir yere yapıştırabilirsiniz.";
+export const starsTr = "Mağaza puanı ";
+export const haveyougotdiscountTr = "İndirimden yararlandınız mı ? ";
+export const yournotesTr = "Notlarınız";
+export const sayyesornoTr = "Evet ya da hayır de";
+export const discountgotTr = "Discount Got?";
+export const yesTr = "Evet";
+export const noTr = "HAYIR";
+export const kindlyaddstarsTr = "Puanla";
+export const availalepackagesTr = "Kullanılabilir Paketler";
+export const oneMonthTr = "1 ay";
+export const threeMonthsTr = "3 ay";
+export const sixMonthsTr = "6 ay";
+export const twelveMonthsTr = "12 ay";
+export const packagecostTr = "Paket fiyatı ";
+export const privacytitleTr = "Gizlilik";
+export const termsofuseTr = "Kullanım koşulları";
+export const companyinformationTr = "Bilgileriniz";
+export const locationdetailsTr = "Adres bilgileri:";
+export const addressTr = "Adres:";
+export const streetTr = "Sokak:";
+export const officeTr = "Ofis #:";
+export const formalemailsTr = "E -posta";
+export const formalcallcentercontactTr = "Müşteri hizmetleri";
+export const socialcontactTr = "Sosyal medya";
+export const phonenumbersTr = "Phone Numbers";
+export const phonenumberTr = "Phone Number:";
+export const contactformTr = "Contact Form";
+export const enteryourusernameTr = "Enter your username";
+export const enteryourphonenumberTr = "Enter your phone number";
+export const enteryouremailTr = "Enter your email";
+export const enteryourmessageTr = "Enter your message";
+export const clientregistrationformTr = "Client registration form";
+export const fullnameTr = "adı soyadı ";
+export const passwordTr = "Şifre";
+export const confirmpasswordTr = "Şifreyi tekrar gir ";
+export const imnotarobotTr = "I'm not a robot";
+export const registerTr = "Üye ol ";
+export const alreadyhaveaccountTr = "Already have account? Login";
+export const registrationsuccessfulTr =
+  "Registration successful. You need to verify your account. We sent an activation link, please check your email.";
+// Continue adding more as needed...
