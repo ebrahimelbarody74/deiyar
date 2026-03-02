@@ -1,7 +1,7 @@
 import React from "react";
 import { FaStar, FaUser } from "react-icons/fa6";
 // import { HiOutlineOfficeBuilding } from "react-icons/hi2";
-import img from "../../assets/067a402b2d04aa13e01689973963a84e87125402.jpg"; // Placeholder for the image
+import img from "../../assets/the-silent-traveller-in-the-hospitality-industry.jpg"; // Placeholder for the image
 import { HiOutlineOfficeBuilding } from "react-icons/hi";
 export default function TestimonialsSection({}) {
   const testimonials = [

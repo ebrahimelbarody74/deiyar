@@ -1,16 +1,9 @@
 import React from "react";
-import img from "../../assets/Group 1000001344.png";
 import Title from "../title/Title";
-const HeroSection = () => {
-  const heroSectionStyle = {
-    backgroundImage: `url("${img}")`,
-    backgroundSize: "cover",
-    backgroundPosition: "center",
-    backgroundRepeat: "no-repeat",
-  };
 
+const HeroSection = () => {
   return (
-    <section className="hero-section text-white py-16" style={heroSectionStyle}>
+    <section className="hero-section text-white py-16 bg-[#3E8FB3]">
       <Title title={" القيم والامانه المهنيه"} color="white" />
 
       <div className="container mx-auto px-6">

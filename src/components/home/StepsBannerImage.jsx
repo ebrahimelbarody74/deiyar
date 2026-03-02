@@ -1,5 +1,5 @@
 import React from "react";
-import img from "../../assets/bgTable.jpg";
+import img from "../../assets/thumbnail_547ef761-2a12-425a-9953-afea15c47b55.png.2048x2048_q85.jpg";
 import Title from "../title/Title";
 const StepsBannerImage = ({ howhosting }) => {
   // Responsive positions using Tailwind breakpoints
@@ -20,25 +20,28 @@ const StepsBannerImage = ({ howhosting }) => {
         backgroundImage: `url('${img}')`,
       }}
     >
-      <Title
-        title="كيف تستضيف؟"
-        className="text-white drop-shadow-lg pt-2 md:pt-3"
-        color="white"
-      />
+      <div className="absolute inset-0 bg-black bg-opacity-50" />
+      <div className="absolute inset-0 z-10">
+        <Title
+          title="كيف تستضيف؟"
+          className="text-white drop-shadow-lg pt-2 md:pt-3"
+          color="white"
+        />
 
-      {howhosting?.map((step, index) => (
-        <div
-          key={index}
-          className={`absolute ${positions[index]} text-white text-center max-w-[100px] md:max-w-[150px]`}
-        >
-          <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold leading-tight">
-            {String(index + 1).padStart(2, "0")}
-          </h2>
-          <p className="text-xs md:text-sm lg:text-base mt-0.5 md:mt-1">
-            {step.title}
-          </p>
-        </div>
-      ))}
+        {howhosting?.map((step, index) => (
+          <div
+            key={index}
+            className={`absolute ${positions[index]} text-white text-center max-w-[100px] md:max-w-[150px]`}
+          >
+            <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold leading-tight">
+              {String(index + 1).padStart(2, "0")}
+            </h2>
+            <p className="text-xs md:text-sm lg:text-base mt-0.5 md:mt-1">
+              {step.title}
+            </p>
+          </div>
+        ))}
+      </div>
     </div>
   );
 };
